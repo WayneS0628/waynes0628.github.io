@@ -4,42 +4,42 @@
   "points": [
     {
       "id": "autonomous-data-analyst",
-      "x": 0.7413,
-      "y": 0.5833,
+      "x": 0.7462,
+      "y": 0.5822,
       "nearest": "claude-rag-chatbot",
       "similarity": 0.43
     },
     {
       "id": "claude-rag-chatbot",
-      "x": 0.8769,
-      "y": 0.3469,
+      "x": 0.8987,
+      "y": 0.361,
       "nearest": "autonomous-data-analyst",
       "similarity": 0.43
     },
     {
       "id": "cleantube",
-      "x": 0.5517,
-      "y": 0.2334,
+      "x": 0.578,
+      "y": 0.2489,
       "nearest": "claude-rag-chatbot",
       "similarity": 0.38
     },
     {
       "id": "cuad-contract-triage",
-      "x": 0.7281,
-      "y": 0.8707,
+      "x": 0.7061,
+      "y": 0.8943,
       "nearest": "autonomous-data-analyst",
-      "similarity": 0.324
+      "similarity": 0.307
     },
     {
       "id": "spotify-tracks-explorer",
       "x": 0.1,
-      "y": 0.2814,
+      "y": 0.2522,
       "nearest": "cleantube",
       "similarity": 0.239
     },
     {
       "id": "titanic-dtvsnn",
-      "x": 0.2178,
+      "x": 0.2097,
       "y": 0.9,
       "nearest": "autonomous-data-analyst",
       "similarity": 0.236
