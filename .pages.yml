@@ -64,7 +64,9 @@ content:
             - { name: shipped, label: Shipped }
             - { name: training, label: Training (in progress) }
             - { name: planned, label: Planned }
-      - { name: featured, label: Show on homepage, type: boolean, description: The newest 4 featured projects appear on the homepage. }
+      - { name: featured, label: Show on homepage, type: boolean, description: Up to 4 featured projects appear on the homepage, sorted by Homepage position. }
+      - { name: homeOrder, label: Homepage position, type: number, description: "1 = first card on the homepage. Leave empty to sort by date after the numbered ones." }
+      - { name: order, label: Work page position, type: number, description: "1 = top of the Work page. Leave empty to sort by date after the numbered ones." }
       - { name: cover, label: Cover image, type: image }
       - { name: coverAlt, label: Cover image description, type: string, description: "What the image shows, for screen readers. Required if there's a cover." }
       - { name: github, label: GitHub URL, type: string }

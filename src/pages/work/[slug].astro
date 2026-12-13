@@ -1,15 +1,14 @@
 ---
 import { getCollection, render } from 'astro:content';
 import { getImage } from 'astro:assets';
+import { byPosition } from '../../lib/order';
 import Cover from '../../components/Cover.astro';
 import Base from '../../layouts/Base.astro';
 import Status from '../../components/Status.astro';
 import Val from '../../components/Val.astro';
 
 export async function getStaticPaths() {
-  const projects = (await getCollection('projects', ({ data }) => !data.draft)).sort(
-    (a, b) => b.data.date.valueOf() - a.data.date.valueOf(),
-  );
+  const projects = (await getCollection('projects', ({ data }) => !data.draft)).sort(byPosition('order'));
   return projects.map((project, i) => ({
     params: { slug: project.id },
     props: { project, prev: projects[i - 1], next: projects[i + 1] },

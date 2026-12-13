@@ -1,12 +1,11 @@
 ---
 import { getCollection } from 'astro:content';
+import { byPosition } from '../../lib/order';
 import Base from '../../layouts/Base.astro';
 import Status from '../../components/Status.astro';
 import Val from '../../components/Val.astro';
 
-const projects = (await getCollection('projects', ({ data }) => !data.draft)).sort(
-  (a, b) => b.data.date.valueOf() - a.data.date.valueOf(),
-);
+const projects = (await getCollection('projects', ({ data }) => !data.draft)).sort(byPosition('order'));
 const counts = {
   shipped: projects.filter((p) => p.data.status === 'shipped').length,
   training: projects.filter((p) => p.data.status === 'training').length,
@@ -19,7 +18,7 @@ const counts = {
     <p class="label"><b>[01]</b> Work</p>
     <h1 class="page__title">The pipeline</h1>
     <p class="page__lede">
-      Everything I've built or am building, newest first. Each one opens into a model card: the task, the data, the
+      Everything I've built or am building. Each one opens into a model card: the task, the data, the
       model, and what actually happened.
     </p>
     <p class="mono counts">

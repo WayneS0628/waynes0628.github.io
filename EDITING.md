@@ -37,7 +37,9 @@ npm run dev      # http://localhost:4321, reloads as you edit
    metric: 0.91 F1 on held-out test   # real values only; leave the line out if there isn't one
    stack: [Python, PyTorch]
    status: shipped                     # shipped | training | planned (shown as [done] / [in progress] / [next])
-   featured: true                      # true = shows on the homepage (newest 4 are shown)
+   featured: true                      # true = shows on the homepage (4 are shown)
+   homeOrder: 1                        # optional: position on the homepage (1 = first)
+   order: 1                            # optional: position on the Work page (1 = top)
    cover: ./cover.jpg                  # optional image in the same folder
    coverAlt: What the cover image shows
    github: https://github.com/WayneS0628/my-project

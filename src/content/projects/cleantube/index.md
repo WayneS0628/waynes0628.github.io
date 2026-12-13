@@ -8,7 +8,8 @@ data: Your search query, nothing else
 model: No ML. A single-page HTML wrapper
 stack: [HTML, JavaScript, Claude]
 status: shipped
-featured: true
+featured: false
+order: 6
 github: https://github.com/WayneS0628/cleantube
 demo: https://waynesimmonsjr.com/cleantube/
 date: 2026-06-02
