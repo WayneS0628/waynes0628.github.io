@@ -12,7 +12,9 @@ stack:
   - Streamlit
   - Anthropic API
 status: shipped
-featured: false
+featured: true
+homeOrder: 4
+order: 3
 github: https://github.com/WayneS0628/claude-rag-chatbot
 date: 2026-10-20
 draft: false

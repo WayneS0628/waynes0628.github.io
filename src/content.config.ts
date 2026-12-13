@@ -25,6 +25,8 @@ const projects = defineCollection({
       stack: z.array(z.string()).default([]),
       status: z.enum(['shipped', 'training', 'planned']),
       featured: z.boolean().default(false),
+      homeOrder: z.number().optional(), // position on the homepage (1 = first); unset = after, newest first
+      order: z.number().optional(), // position on the Work page (1 = first); unset = after, newest first
       cover: cover(image),
       coverAlt: z.string().optional(),
       github: z.string().optional(),

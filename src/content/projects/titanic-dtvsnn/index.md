@@ -10,6 +10,8 @@ metric: 0.818 F1 on local test, 0.7608 Kaggle public score
 stack: [Python, scikit-learn, Keras, pandas, Streamlit]
 status: shipped
 featured: true
+homeOrder: 2
+order: 4
 cover: ./cover.jpeg
 coverAlt: Illustration of a glowing decision tree beside a neural network
 github: https://github.com/WayneS0628/Titanic-DTvsNN

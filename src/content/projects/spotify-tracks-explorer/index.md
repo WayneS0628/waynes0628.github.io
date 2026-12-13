@@ -10,6 +10,8 @@ metric: ~89k unique tracks after deduplication
 stack: [Python, pandas, Plotly, Streamlit]
 status: shipped
 featured: true
+homeOrder: 3
+order: 5
 cover: ./cover.png
 coverAlt: Orange and red audio waveform bars on a cream background
 github: https://github.com/WayneS0628/spotify-tracks-explorer

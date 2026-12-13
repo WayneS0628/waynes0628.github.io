@@ -10,6 +10,8 @@ metric: 0.803 macro F1 on the official test split (10 priority clause types), up
 stack: [Python, PyTorch, Hugging Face Transformers, scikit-learn, pandas]
 status: shipped
 featured: true
+homeOrder: 1
+order: 2
 team: 7-person Break Through Tech AI Studio team, for Accenture
 github: https://github.com/Break-Through-Tech/Accenture-1T-contract-review-challenge
 date: 2026-09-01

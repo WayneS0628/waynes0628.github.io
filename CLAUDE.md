@@ -43,9 +43,9 @@ npm run map      # recompute src/data/project-map.json (see Project map)
 ## Adding a project
 
 1. Get the facts from the repo (`gh api repos/WayneS0628/<repo>/readme`), its commits, and Wayne's resume. Ask him for anything else.
-2. Create `src/content/projects/<slug>/index.md`; the folder name is the URL (`/work/<slug>/`). Frontmatter is validated by zod in `src/content.config.ts`: `title, summary, outcome?, verb? (find|answer|simplify|anticipate|delight), task, data, model, metric?, stack[], status (shipped|training|planned), featured, cover?, coverAlt?, github?, demo?, writeup?, team?, date, draft`. `outcome` shows first as "Gets done"; `verb` puts the project in its homepage verb tile. Status displays as `[done]` / `[in progress]` / `[next]` (`src/components/Status.astro`).
+2. Create `src/content/projects/<slug>/index.md`; the folder name is the URL (`/work/<slug>/`). Frontmatter is validated by zod in `src/content.config.ts`: `title, summary, outcome?, verb? (find|answer|simplify|anticipate|delight), task, data, model, metric?, stack[], status (shipped|training|planned), featured, homeOrder?, order?, cover?, coverAlt?, github?, demo?, writeup?, team?, date, draft`. `outcome` shows first as "Gets done"; `verb` puts the project in its homepage verb tile. Status displays as `[done]` / `[in progress]` / `[next]` (`src/components/Status.astro`).
 3. Put images next to `index.md` and reference them as `./file.png` (Astro optimizes them). Always write real alt text.
-4. The homepage shows the **newest 4** projects with `featured: true`.
+4. The homepage shows 4 projects with `featured: true`, sorted by `homeOrder`. The Work page, project prev/next, and the palette sort by `order`. Unnumbered entries go after numbered ones, newest first (`src/lib/order.ts`).
 5. Run `npm run map` and commit `src/data/project-map.json`. Its ML packages live in `scripts/project-map/` (own `package.json`, ~600 MB local cache, gitignored, never installed by CI).
 6. Open a PR.
 

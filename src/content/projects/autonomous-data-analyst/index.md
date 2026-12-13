@@ -10,6 +10,7 @@ metric: Not measured yet
 stack: [Python, MCP, Postgres, FastAPI, Docker, Langfuse]
 status: training
 featured: false
+order: 1
 date: 2026-11-01 # start date; only the year is shown on the site
 ---
 
